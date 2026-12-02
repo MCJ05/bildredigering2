@@ -10,13 +10,13 @@
     </head>
     <body>
         <header>
-            <div class="header-wrapper">
-                <div class="logo-header">
+            <section class="header-wrapper">
+                <article class="logo-header">
                     <a href="index.html">
                         <img src="images/logo-vit.svg" alt="logotyp för MJ">
                     </a>
-                </div>
-                <div class="nav-header">
+                </article>
+                <article class="nav-header">
                     <nav>
                         <ul>
                             <li><a href="index.html">START</a></li>
@@ -24,16 +24,19 @@
                             <li><a href="ommig.html">OM MIG</a></li>
                         </ul>
                     </nav>
-                </div>
-            </div>
+                </article>
+            </section>
         </header>
         <main>
-            <div class="container">
+            <section class="container">
                 <picture>
-                    <source srcset="header.webp" type="images/webp">
-                    <img src="images/header.png" alt="en människa som står framför snö mitt uppe på ett fjäll med utsikt av andra fjäll" loading="lazy">
-                </picture>            </div>
-            <div class="grid-container">
+                    <source type="image/webp"
+                        srcset="images/header-mini.webp 400w,
+                            images/header.webp 1200w">
+                    <img src="images/header.png" alt="en människa som står framför snö mitt uppe på ett fjäll med utsikt av andra fjäll">
+                </picture>            
+            </section>
+            <article class="grid-container">
                 <section class="main-wrapper">
                     <h1>Om mig</h1>
                     <p>
@@ -58,7 +61,7 @@
                         <img src="images/profilbild.png" alt="utklipt bild på mig, bilden är tagen i en spegel och visar Moa som ler och håller i en dator" loading="lazy">
                     </picture>
                 </section>
-            </div>
+            </article>
         </main>
         <footer>
             <div class="footer-wrapper">
