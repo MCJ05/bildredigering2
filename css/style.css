@@ -205,6 +205,10 @@ footer nav ul li a {
         font-weight: bold;
     }
     
+    .container img {
+        max-width: 100%;
+    }
+    
     .mySlides img {
         max-height: 700px;
     }
