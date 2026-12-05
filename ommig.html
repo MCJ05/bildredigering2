@@ -2,11 +2,11 @@
 <html lang="sv">
     <head>
         <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width initial-scake=1.0">
-        <title>Bild redigering</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Om mig</title>
         <link rel="stylesheet" href="css/mig.css">
-        <link rel="icon" type="images/png" sizes="32x32" href="images/favicon.png">
-        <link rel="icon" type="images/x-icon" href="images/favicon.ico">
+        <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+        <link rel="icon" type="image/x-icon" href="images/favicon.ico">
     </head>
     <body>
         <header>
@@ -32,11 +32,12 @@
                 <picture>
                     <source type="image/webp"
                         srcset="images/header-mini.webp 400w,
-                            images/header.webp 1200w">
-                    <img src="images/header.png" alt="en människa som står framför snö mitt uppe på ett fjäll med utsikt av andra fjäll">
+                            images/header.webp 1200w"
+                            sizes="(max-width: 700px) 100vw, 1200px">
+                    <img src="images/header.png" alt="en människa som står framför snö mitt uppe på ett fjäll med utsikt av andra fjäll" width="1200" height="800">
                 </picture>            
             </section>
-            <article class="grid-container">
+            <div class="grid-container">
                 <section class="main-wrapper">
                     <h1>Om mig</h1>
                     <p>
@@ -57,11 +58,11 @@
                 <section class="side-wrapper">
                     <h2>Profilbild:</h2>
                     <picture>
-                        <source srcset="profilbild.webp" type="images/webp">
-                        <img src="images/profilbild.png" alt="utklipt bild på mig, bilden är tagen i en spegel och visar Moa som ler och håller i en dator" loading="lazy">
+                        <source type="images/webp" srcset="profilbild.webp">
+                        <img src="images/profilbild.png" alt="utklippt bild på mig, bilden är tagen i en spegel och visar Moa som ler och håller i en dator" width="400" height="400" loading="lazy">
                     </picture>
                 </section>
-            </article>
+            </div>
         </main>
         <footer>
             <div class="footer-wrapper">

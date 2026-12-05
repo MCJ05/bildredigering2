@@ -2,12 +2,12 @@
 <html lang="sv">
     <head>
         <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width initial-scale=1.0">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Bild redigering</title>
         <link rel="stylesheet" href="css/style.css">
         <script src="js/main.js" defer></script>
-        <link rel="icon" type="images/png" sizes="32x32" href="images/favicon.png">
-        <link rel="icon" type="images/x-icon" href="images/favicon.ico">
+        <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+        <link rel="icon" type="image/x-icon" href="images/favicon.ico">
     </head>
     <body>
         <!--HEADERT-->
@@ -33,43 +33,44 @@
         <main>
             <section class="container">
                 <picture>
-                    <source type="image/webp"
-                        srcset="images/header-mini.webp 400x,
-                            images/header.webp 1200x">
-                    <img src="images/header.png" alt="en människa som står framför snö mitt uppe på ett fjäll med utsikt av andra fjäll" style="width: 100%;">
+                    <source type="images/webp"
+                        srcset="images/header-mini.webp 400w,
+                            images/header.webp 1200w">
+                    <img src="images/header.png" alt="en människa som står framför snö mitt uppe på ett fjäll med utsikt av andra fjäll" width="1200" height="800">
                 </picture>            
             </section>
             <section class="slideshow-container">
                 <h1>Natur bilder</h1>
                 <article class="mySlides fade">
                     <picture>
-                        <source type="image/webp"
-                        srcset="images/bildserie001-mini.webp 450x,
-                            images/bildserie001 1000x">
-                        <img src="images/bildserie001.jpg" alt="två rosa blommor som växer på ett berg fullt av grönska med andra gröna berg i bakgrunden" style="width:100%" loading="lazy">
+                        <source type="images/webp"
+                        srcset="images/bildserie001-mini.webp 450w,
+                            images/bildserie001 1200w"
+                            sizes="(max-width: 700px) 100vw, 1000px">
+                        <img src="images/bildserie001.jpg" alt="två rosa blommor som växer på ett berg fullt av grönska med andra gröna berg i bakgrunden" style="width:100%">
                     </picture>
                 </article>
                 <article class="mySlides fade">
                     <picture>
-                        <source type="image/webp"
-                        srcset="images/bildserie002-mini.webp 450px,
-                            images/bildserie002.webp 1000x">
+                        <source type="images/webp"
+                        srcset="images/bildserie002-mini.webp 450w,
+                            images/bildserie002.webp 1000w"
+                            sizes="(max-width: 700px) 100vw, 1000px">
                         <img src="images/bildserie002.jpg" alt="en ko som ligger på gräs med ett berg och havet i bakgrunden" style="width:100%" loading="lazy">
                     </picture>
                 </article>
                 <article class="mySlides fade">
                     <picture>
-                        <source type="image/webp"
-                        srcset="images/bildserie003-mini.webp,
-                            images/bildserie003.webp">
+                        <source type="images/webp"
+                        srcset="images/bildserie003-mini.webp 450w,
+                            images/bildserie003.webp 1000w"
+                            sizes="(max-width: 700px) 100vw, 1000px">
                         <img src="images/bildserie003.jpg" alt="en dykare under vatten med bubblor runt åvanför sig och dykaren håller i ett rep" style="width:100%" loading="lazy">
                     </picture>
                 </article>
                 <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
                 <a class="next" onclick="plusSlides(1)">&#10095;</a>
             </section>
-            <br>
-            <br>
             <section class="main-wrapper">
                 <h2>Beskrivning av uppgiften</h2>
                 <p>
