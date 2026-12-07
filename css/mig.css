@@ -54,6 +54,11 @@ nav ul li a {
 }
 
 /* MAIN */
+.container picture,
+.container img {
+    width: 100%;
+}
+
 .grid-container {
     display: flex;
     flex-direction: column;
@@ -71,6 +76,13 @@ nav ul li a {
 
 .main-wrapper p {
     font-size: 1.1rem;
+}
+
+.side-wrapper picture,
+.side-wrapper img {
+    display: block;
+    margin-left: auto;
+    width: fit-content;
 }
 
 .side-wrapper h2 {
@@ -111,7 +123,7 @@ footer nav ul {
     list-style-type: none;
     text-align: center;
     justify-content: center;
-    gap: 10px;
+    gap: 30px;
 }
 
 footer nav ul li a {
