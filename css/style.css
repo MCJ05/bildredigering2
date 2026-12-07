@@ -77,6 +77,11 @@ nav ul li a {
     align-items: center;
 }
 
+.container picture,
+.container img {
+    width: 100%;
+}
+
 /* BILDSPELET */
 
 .slideshow-container {
@@ -184,7 +189,7 @@ footer nav ul {
     list-style-type: none;
     text-align: center;
     justify-content: center;
-    gap: 10px;
+    gap: 30px;
     padding: 0;
     margin: 0;
 }
