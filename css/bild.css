@@ -109,7 +109,7 @@ footer nav ul {
     list-style-type: none;
     text-align: center;
     justify-content: center;
-    gap: 10px;
+    gap: 30px;
 }
 
 footer nav ul li a {
@@ -171,6 +171,11 @@ footer nav ul li a {
         "card-grid6 card-grid6"
         "card-grid7 card-grid8"
         "card-grid9 card-grid9";
+    }
+
+    .grid-container picture,
+    .grid-container img {
+        width: 100%;
     }
 
     .grid-container h1 {
